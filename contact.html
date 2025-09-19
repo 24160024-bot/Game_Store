@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Game Store</title>
+
+  <!-- Bootstrap CSS محلي -->
+  <link rel="stylesheet" href="C:\Users\KT\Desktop\مشروع الويب\bootstrap\css\bootstrap.min.css">
+
+  <!-- Font Awesome محلي -->
+  <link rel="stylesheet" href="C:\Users\KT\Desktop\مشروع الويب\fontawesome-free-6.7.2-web\css\all.css">
+  <link rel="stylesheet" href="C:\Users\KT\Desktop\مشروع الويب\fontawesome-free-6.7.2-web\css\all.min.css">
+
+  <!-- CSS الخاص بالموقع -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      font-family: sans-serif;
+    }
+    header {
+      background: #000;
+      padding: 20px;
+      text-align: center;
+      color: #e63946; /* أحمر */
+    }
+    .contact-section {
+      padding: 50px 20px;
+    }
+    .contact-section h2 {
+      color: #e63946;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .contact-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      text-align: center;
+      border: 1px solid #e63946;
+    }
+    .contact-card i {
+      font-size: 2rem;
+      color: #e63946;
+      margin-bottom: 10px;
+    }
+    .form-label {
+      color: #e63946;
+    }
+    .form-control {
+      background: #222;
+      border: 1px solid #444;
+      color: #fff;
+    }
+    .form-control:focus {
+      background: #333;
+      border-color: #e63946;
+      box-shadow: none;
+      color: #fff;
+    }
+    .btn-custom {
+      background: #e63946;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      background: #ff4d5a;
+      color: #000;
+    }
+   nav .social-icons {
+  text-align: center;
+  margin: 5px 0;
+  background-color: #000;
+  
+}
+
+.social-icons a {
+  color: #fdfdfd; 
+  margin: 0 6px;
+  font-size: 20px;
+  transition: 0.3s;
+  background-color: #141313;
+  border-radius: 10px;
+}
+
+.social-icons a:hover {
+  color: #ea2e2e;  
+}
+    footer {
+      text-align: center;
+      background: #000;
+      padding: 15px;
+      margin-top: 30px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Game Store</h1>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact-section container">
+    <h2>Contact Us</h2>
+
+    <div class="row">
+      <!-- Contact Info -->
+      <div class="col-md-4">
+        <div class="contact-card">
+          <i class="fas fa-envelope"></i>
+          <p>Email: support@gamestore.com</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="contact-card">
+          <i class="fas fa-phone"></i>
+          <p>Phone: +123 456 789</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <p>Location: Sana'a, Yemen</p>
+        </div>
+      </div>
+    </div>
+     <!-- ✅ شريط التنقل -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand text-danger" href="index.html">Game Store</a>
+      <button class="navbar-toggler bg-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active" href="signup-login.html">LOG IN</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<nav>
+  <div class="social-icons">
+    <a href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com/yourpage" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.facebook.com/yourpage" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="https://www.twitter.com/yourpage" target="_blank"><i class="fab fa-twitter"></i></a>
+  </div>
+</nav>
+    <!-- Contact Form -->
+    <form class="mt-4">
+      <div class="mb-3">
+        <label for="name" class="form-label">Your Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your name">
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Your Email</label>
+        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+      </div>
+
+      <div class="mb-3">
+        <label for="message" class="form-label">Your Message</label>
+        <textarea class="form-control" id="message" rows="4" placeholder="Write your message"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-custom">Send Message</button>
+    </form>
+  </section>
+  <aside>
+   
+  </aside>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Game Store. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS محلي -->
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

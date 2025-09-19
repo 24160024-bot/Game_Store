@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+ <meta charset="UTF-8E">
+ <meta name="viewport"
+  content="width+=device-width initial-sdale=1.0">
+ <title>our products - Game store</title> 
+ <link rel="stylesheet" href="CSS/style.css">
+</head>
+ <body class="products">
+
+    <header>
+<h1>Game store</h1>
+</header>
+<nav>
+    <form action="#" method="get">
+        <input type="search" name="search"
+         placeholder="Search for games">
+    </form>
+
+    <ul>
+        <li>
+    <a href="index.html">HOME</a>
+    <a href="products.html">OUR PRODUCTS</a>
+    <a href="contact.html">CONTACT US</a>
+    <a href="offers.html">OUR OffERS</a>
+     <a href="services.html">OUR SERVICES</a> 
+    </li>
+    </ul>
+</nav> 
+<main class="products-table">
+<h2>Our products</h2>
+<p>In this section , you will find a wide variety of vido games :
+    action adventure sports ans strategy 
+Browse the table beliow to see prices and details</p>
+<section>
+    <div></div>
+</section>
+    <section>
+<table>
+    
+        <tr>
+            <th>Image</th>
+            <th>Game</th>
+            <th>price</th>
+            <th>Add to cart</th>
+            
+        </tr>
+        <tr>
+         <td><img src="IMAGES/imge2.jpg" alt="spider gwen"
+             width="30" height="40"  >  </td>
+         <td>Spider Gwen</td> 
+         <td>$10</td> 
+         <td><a href="#">Add to card</a></td> 
+        </tr>
+        <tr>
+            <td><img src="IMAGES/imge3.jpg" alt="CTR" 
+                 width="30" height="40" >  </td>
+            <td>STR</td> 
+            <td>$15</td> 
+            <td><a href="#">Add to card</a></td> 
+         </tr>
+        <tr>
+            <td><img src="IMAGES/imge4.jpg" alt="SONIC"  width="30" height="40" > </td>
+            <td>Conic</td> 
+            <td>$12</td> 
+            <td><a href="#">Add to card</a></td> 
+
+        </tr>
+        <tr>
+            <td><img src="IMAGES/imge5.jpg" alt="human fall flat"  width="30" height="40" >  </td>
+            <td>Human fall flat</td> 
+            <td>$9</td> 
+            <td><a href="#">Add to card</a></td> 
+            
+        </tr>
+    </table>
+</section>
+</main>
+   
+   <footer>
+    <p></p>
+
+   </footer>
+ </body>
+</html>
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ </body>
+
+
+
+
+
+
+
+    
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>

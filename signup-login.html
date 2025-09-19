@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account - Game Store</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="C:\Users\KT\Desktop\مشروع الويب\fontawesome-free-6.7.2-web\css\all.css">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background: #000;
+      padding: 20px;
+      text-align: center;
+      color: #e63946;
+    }
+
+    .auth-container {
+      max-width: 400px;
+      margin: 50px auto;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid #e63946;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .nav-tabs .nav-link {
+      color: #e63946;
+    }
+
+    .nav-tabs .nav-link.active {
+      background-color: #e63946;
+      color: #000;
+      border-color: #e63946 #e63946 #111;
+    }
+
+    .form-control {
+      background: #222;
+      border: 1px solid #444;
+      color: #fff;
+    }
+
+    .form-control:focus {
+      background: #333;
+      border-color: #e63946;
+      box-shadow: none;
+      color: #fff;
+    }
+
+    .btn-custom {
+      background: #e63946;
+      color: #fff;
+      font-weight: bold;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .btn-custom:hover {
+      background: #ff4d5a;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Game Store Account</h1>
+  </header>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand text-danger" href="index.html">Game Store</a>
+      <button class="navbar-toggler bg-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active" href="signup-login.html">LOG IN</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="auth-container">
+    <!-- Tabs -->
+    <ul class="nav nav-tabs mb-3" id="authTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login" type="button" role="tab">Login</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup" type="button" role="tab">Sign Up</button>
+      </li>
+    </ul>
+
+    <div class="tab-content">
+      <!-- Login Tab -->
+      <div class="tab-pane fade show active" id="login" role="tabpanel">
+        <form>
+          <div class="mb-3">
+            <label for="login-email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="login-email" placeholder="Enter email" required>
+          </div>
+          <div class="mb-3">
+            <label for="login-password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="login-password" placeholder="Enter password" required>
+          </div>
+          <button type="submit" class="btn btn-custom">Login</button>
+        </form>
+      </div>
+
+      <!-- Sign Up Tab -->
+      <div class="tab-pane fade" id="signup" role="tabpanel">
+        <form>
+          <div class="mb-3">
+            <label for="signup-username" class="form-label">Username</label>
+            <input type="text" class="form-control" id="signup-username" placeholder="Enter username" required>
+          </div>
+          <div class="mb-3">
+            <label for="signup-email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="signup-email" placeholder="Enter email" required>
+          </div>
+          <div class="mb-3">
+            <label for="signup-password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="signup-password" placeholder="Enter password" minlength="6" required>
+          </div>
+          <div class="mb-3">
+            <label for="signup-confirm-password" class="form-label">Confirm Password</label>
+            <input type="password" class="form-control" id="signup-confirm-password" placeholder="Confirm password" minlength="6" required>
+          </div>
+          <button type="submit" class="btn btn-custom">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
